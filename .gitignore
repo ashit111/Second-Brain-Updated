@@ -1,0 +1,115 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+dist/
+build/
+
+# Environment variables
+# ============================================
+# Keep .env.example, .env.local, .env.docker, .env.render in git
+# Ignore actual .env files that contain secrets
+# ============================================
+.env
+backend/.env
+frontend/.env
+
+# Allow environment templates to be committed
+!backend/.env.example
+!backend/.env.local
+!backend/.env.docker
+!backend/.env.render
+!frontend/.env.example
+!frontend/.env.local
+!frontend/.env.docker
+!frontend/.env.render
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+.cache/
+temp/
+tmp/
+logs/
+/backend/uploads/
+# Environment files
+backend/.env.docker
+backend/.env.local
+backend/.env
+
+# Exclude old documentation and temporary files
+BOT_INTERACTION_FIXES.md
+CACHING_*.md
+FIX_COMPLETE_*.md
+GEMINI_END_TO_END_FIX.md
+QUERY_RETRIEVAL_FIX_COMPLETE.md
+RAG_VALIDATION_REPORT.md
+SWITCH_TO_PINECONE_GUIDE.md
+VOICE_RECORDER_FIX_COMPLETE.md
+INVESTOR_PITCH_TECH_SUMMARY.md
+CACHING_SUMMARY.txt
+docs/archive/
+knowledge_base/
+learnings/
+
+# ChromaDB data (should be generated per environment)
+backend/chromadb_data/
+
+# Test scripts (keep only if needed for development)
+test_*.py
+debug_*.py
+diagnose_*.py
+monitor_*.py

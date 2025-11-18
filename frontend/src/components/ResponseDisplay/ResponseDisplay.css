@@ -1,0 +1,78 @@
+.response-display {
+  margin-bottom: 24px;
+}
+
+.query-card {
+  margin-bottom: 12px;
+  background: #f5f5f5;
+}
+
+.answer-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.answer-content {
+  font-size: 15px;
+  line-height: 1.8;
+  padding: 12px 0;
+}
+
+.answer-content h1 {
+  font-size: 24px;
+  margin-top: 16px;
+}
+
+.answer-content h2 {
+  font-size: 20px;
+  margin-top: 16px;
+}
+
+.answer-content h3 {
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.answer-content p {
+  margin-bottom: 12px;
+}
+
+.answer-content ul,
+.answer-content ol {
+  margin-left: 24px;
+  margin-bottom: 12px;
+}
+
+.answer-content li {
+  margin-bottom: 4px;
+}
+
+.answer-content code {
+  background: #f5f5f5;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+}
+
+.answer-content pre {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+.source-card {
+  border-left: 3px solid #1890ff;
+}
+
+.source-preview {
+  font-size: 13px;
+  display: block;
+  max-height: 60px;
+  overflow: hidden;
+}
+
+.hint-card {
+  background: #e6f7ff;
+  border-color: #91d5ff;
+}

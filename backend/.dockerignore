@@ -1,0 +1,73 @@
+# ============================================
+# Backend .dockerignore
+# Excludes files from Docker build context
+# ============================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.devcontainer/
+
+# Environment files (will be mounted or set in Docker)
+.env
+.env.local
+.env.docker
+.env.render
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+test_*.py
+
+# OS
+.DS_Store
+Thumbs.db
+*.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Documentation (not needed in container)
+*.md
+ARCHITECTURE.md
+DEPLOYMENT.md
+README.md
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Misc
+*.bak
+*.tmp
+.cache/

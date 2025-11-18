@@ -1,0 +1,181 @@
+# ============================================
+# Render Blueprint for Spinach Knowledge Bot
+# Infrastructure as Code for Render.com
+# ============================================
+#
+# This file allows you to deploy the entire stack to Render with one click
+# or via the Render CLI.
+#
+# Usage:
+#   1. Push this file to your repository
+#   2. Go to Render Dashboard → Blueprints
+#   3. Click "New Blueprint Instance"
+#   4. Connect your repository
+#   5. Fill in the environment variables
+#   6. Deploy
+#
+# Or use Render CLI:
+#   render blueprint launch
+
+services:
+  # ============================================
+  # Backend API Service
+  # ============================================
+  - type: web
+    name: spinach-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .  # Use project root so we can access team_quick_actions.json
+    region: oregon  # Change to your preferred region
+    plan: free  # Change to 'starter' for production
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+    branch: main
+    envVars:
+      # ===== REQUIRED: Add these in Render Dashboard =====
+      - key: ANTHROPIC_API_KEY
+        sync: false  # Set manually in dashboard for security
+
+      - key: PINECONE_API_KEY
+        sync: false  # Set manually in dashboard for security
+
+      - key: ACCESS_TOKEN
+        sync: false  # Set manually in dashboard for security
+
+      # ===== Pinecone Configuration =====
+      - key: PINECONE_INDEX_NAME
+        value: spinach-kb
+
+      - key: PINECONE_ENVIRONMENT
+        value: us-east-1
+
+      # ===== LLM Settings =====
+      - key: CLAUDE_MODEL
+        value: claude-sonnet-4-5-20250929
+
+      - key: CLAUDE_TEMPERATURE
+        value: "0.1"
+
+      - key: CLAUDE_MAX_TOKENS
+        value: "2000"
+
+      # ===== Embedding Settings =====
+      - key: EMBEDDING_MODEL
+        value: all-MiniLM-L6-v2
+
+      - key: EMBEDDING_DIMENSION
+        value: "384"
+
+      # ===== RAG Settings =====
+      - key: RETRIEVAL_TOP_K
+        value: "5"
+
+      - key: SEMANTIC_CACHE_THRESHOLD
+        value: "0.95"
+
+      - key: CONFIDENCE_THRESHOLD
+        value: "0.6"
+
+      # ===== Server Settings =====
+      - key: API_HOST
+        value: 0.0.0.0
+
+      - key: API_PORT
+        value: "8000"
+
+      - key: ENVIRONMENT
+        value: production
+
+      - key: LOG_LEVEL
+        value: INFO
+
+      # ===== CORS Configuration =====
+      - key: CORS_ORIGINS
+        value: https://spinach-frontend.onrender.com  # Update with your frontend URL
+
+      - key: CORS_ALLOW_CREDENTIALS
+        value: "True"
+
+      # ===== Redis (Optional - uncomment if using Render Redis) =====
+      # - key: REDIS_URL
+      #   fromService:
+      #     type: redis
+      #     name: spinach-redis
+      #     property: connectionString
+
+      # - key: ENABLE_CACHE
+      #   value: "True"
+
+      # ===== Feature Flags =====
+      - key: ENABLE_PROMPT_CACHING
+        value: "True"
+
+      - key: ENABLE_DIAGRAMS
+        value: "True"
+
+      - key: ENABLE_FEEDBACK
+        value: "True"
+
+  # ============================================
+  # Frontend Static Site
+  # ============================================
+  - type: web
+    name: spinach-frontend
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: true
+    buildFilter:
+      paths:
+        - frontend/**
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: spinach-backend
+          envVarKey: RENDER_EXTERNAL_URL
+
+      - key: VITE_ENABLE_VOICE_INPUT
+        value: "true"
+
+      - key: VITE_ENABLE_IMAGE_UPLOAD
+        value: "true"
+
+      - key: VITE_ENABLE_FEEDBACK
+        value: "true"
+
+  # ============================================
+  # Redis Cache (Optional - Uncomment to enable)
+  # ============================================
+  # - type: redis
+  #   name: spinach-redis
+  #   plan: free  # or 'starter' for production
+  #   maxmemoryPolicy: allkeys-lru
+  #   ipAllowList: []  # Empty allows all Render services
+
+# ============================================
+# Databases (If needed in future)
+# ============================================
+# databases:
+#   - name: spinach-postgres
+#     databaseName: spinach
+#     plan: free
+
+# ============================================
+# Environment Groups (Shared variables)
+# ============================================
+# envVarGroups:
+#   - name: spinach-common
+#     envVars:
+#       - key: LOG_FORMAT
+#         value: json

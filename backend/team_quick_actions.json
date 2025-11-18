@@ -1,0 +1,511 @@
+{
+  "metadata": {
+    "generated_at": "2025-11-06T16:00:00Z",
+    "version": "1.0",
+    "total_teams": 15,
+    "total_quick_actions": 60
+  },
+  "teams": [
+    {
+      "id": "sales_am",
+      "name": "Sales/AM Team",
+      "full_name": "Sales & Account Management",
+      "category": "sales",
+      "description": "Deal logging and revenue tracking",
+      "quick_actions": [
+        {
+          "id": "deal_logging",
+          "label": "How to Log a Deal",
+          "query": "How do I log a new deal in Spinach?",
+          "icon": "📝"
+        },
+        {
+          "id": "hubspot_integration",
+          "label": "HubSpot Integration",
+          "query": "What information do I need from HubSpot for deal logging?",
+          "icon": "🔗"
+        },
+        {
+          "id": "revenue_tracking",
+          "label": "Revenue Tracking",
+          "query": "How do I track and update revenue actuals in Spinach?",
+          "icon": "💰"
+        },
+        {
+          "id": "deal_requirements",
+          "label": "Deal Requirements",
+          "query": "What are the complete requirements for logging a deal?",
+          "icon": "✅"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance Team",
+      "full_name": "Finance",
+      "category": "finance",
+      "description": "Financial validation and credit allocation",
+      "quick_actions": [
+        {
+          "id": "poc_approval",
+          "label": "POC Approval Process",
+          "query": "How do I approve a POC process in Spinach?",
+          "icon": "✅"
+        },
+        {
+          "id": "credit_allocation",
+          "label": "Credit Allocation",
+          "query": "How do I allocate credits for POC processes?",
+          "icon": "💳"
+        },
+        {
+          "id": "financial_validation",
+          "label": "Financial Validation",
+          "query": "What are the financial validation steps for development requests?",
+          "icon": "🔍"
+        },
+        {
+          "id": "client_requests",
+          "label": "Client Requests",
+          "query": "How do I approve or reject client requests on Spinach?",
+          "icon": "👥"
+        },
+        {
+          "id": "bot_requests",
+          "label": "Bot Requests",
+          "query": "How do I manage bot onboarding and offboarding requests?",
+          "icon": "🤖"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "name": "Legal Team",
+      "full_name": "Legal",
+      "category": "legal",
+      "description": "Legal and compliance clearance",
+      "quick_actions": [
+        {
+          "id": "legal_approval",
+          "label": "Legal Approval Process",
+          "query": "What is the legal approval process for development requests?",
+          "icon": "⚖️"
+        },
+        {
+          "id": "document_requirements",
+          "label": "Document Requirements",
+          "query": "What documents are required for legal approval?",
+          "icon": "📄"
+        },
+        {
+          "id": "compliance_checklist",
+          "label": "Compliance Checklist",
+          "query": "What compliance checks must be performed?",
+          "icon": "📋"
+        },
+        {
+          "id": "contract_review",
+          "label": "Contract Review",
+          "query": "What are the contract review guidelines?",
+          "icon": "📑"
+        }
+      ]
+    },
+    {
+      "id": "ops_head",
+      "name": "Ops Head",
+      "full_name": "Operations Head",
+      "category": "operations",
+      "description": "Final approval and PM assignment",
+      "quick_actions": [
+        {
+          "id": "ops_approval",
+          "label": "Approval Process",
+          "query": "How do I approve a development request as Operations Head?",
+          "icon": "✅"
+        },
+        {
+          "id": "pm_assignment",
+          "label": "PM Assignment",
+          "query": "How do I assign a Project Manager to a process?",
+          "icon": "👤"
+        },
+        {
+          "id": "priority_setting",
+          "label": "Priority Setting",
+          "query": "How do I set priority and timeline for processes?",
+          "icon": "⭐"
+        },
+        {
+          "id": "resource_allocation",
+          "label": "Resource Allocation",
+          "query": "What are the resource allocation guidelines?",
+          "icon": "📊"
+        }
+      ]
+    },
+    {
+      "id": "apm",
+      "name": "APM Team",
+      "full_name": "Application Performance Management / Project Managers",
+      "category": "project_management",
+      "description": "Development coordination",
+      "quick_actions": [
+        {
+          "id": "requirements_analysis",
+          "label": "Requirements Analysis",
+          "query": "How do I analyze process requirements as a Project Manager?",
+          "icon": "📋"
+        },
+        {
+          "id": "cs_coordination",
+          "label": "CS Team Coordination",
+          "query": "How do I coordinate with the CS Team for development?",
+          "icon": "🤝"
+        },
+        {
+          "id": "progress_tracking",
+          "label": "Progress Tracking",
+          "query": "How do I track development progress in Spinach?",
+          "icon": "📈"
+        },
+        {
+          "id": "stakeholder_management",
+          "label": "Stakeholder Management",
+          "query": "What are the stakeholder communication guidelines?",
+          "icon": "💬"
+        }
+      ]
+    },
+    {
+      "id": "cs",
+      "name": "CS Team",
+      "full_name": "Customer Success / Operations Engineers",
+      "category": "operations",
+      "description": "Process building and configuration",
+      "quick_actions": [
+        {
+          "id": "myrezoai_access",
+          "label": "my.rezo.ai Access",
+          "query": "How do I access and use my.rezo.ai for process configuration?",
+          "icon": "🔐"
+        },
+        {
+          "id": "process_configuration",
+          "label": "Process Configuration",
+          "query": "How do I configure a new process based on requirements?",
+          "icon": "⚙️"
+        },
+        {
+          "id": "bot_flow_guide",
+          "label": "Bot Flow Guide",
+          "query": "What are the guidelines for building bot flows?",
+          "icon": "🔀"
+        },
+        {
+          "id": "integration_setup",
+          "label": "Integration Setup",
+          "query": "How do I set up integrations for processes?",
+          "icon": "🔗"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "QA Team",
+      "full_name": "Quality Assurance",
+      "category": "quality",
+      "description": "Quality validation and sign-off",
+      "quick_actions": [
+        {
+          "id": "testing_protocols",
+          "label": "Testing Protocols",
+          "query": "What are the testing protocols for process validation?",
+          "icon": "🧪"
+        },
+        {
+          "id": "signoff_procedure",
+          "label": "Sign-off Procedure",
+          "query": "How do I sign off a process after testing?",
+          "icon": "✍️"
+        },
+        {
+          "id": "quality_standards",
+          "label": "Quality Standards",
+          "query": "What quality standards must be met before sign-off?",
+          "icon": "⭐"
+        },
+        {
+          "id": "issue_reporting",
+          "label": "Issue Reporting",
+          "query": "How do I report issues to APM and CS Teams?",
+          "icon": "🐛"
+        }
+      ]
+    },
+    {
+      "id": "it",
+      "name": "IT Team",
+      "full_name": "DevOps / IT Infrastructure",
+      "category": "infrastructure",
+      "description": "Production deployment",
+      "quick_actions": [
+        {
+          "id": "deployment_process",
+          "label": "Deployment Process",
+          "query": "What is the process for deploying to production?",
+          "icon": "🚀"
+        },
+        {
+          "id": "production_config",
+          "label": "Production Configuration",
+          "query": "How do I configure production settings?",
+          "icon": "⚙️"
+        },
+        {
+          "id": "monitoring_setup",
+          "label": "Monitoring Setup",
+          "query": "What monitoring is required for deployed processes?",
+          "icon": "📊"
+        },
+        {
+          "id": "troubleshooting",
+          "label": "Troubleshooting",
+          "query": "How do I troubleshoot deployment issues?",
+          "icon": "🔧"
+        }
+      ]
+    },
+    {
+      "id": "bizops",
+      "name": "BizOps",
+      "full_name": "Business Operations",
+      "category": "operations",
+      "description": "Scheduler management",
+      "quick_actions": [
+        {
+          "id": "scheduler_setup",
+          "label": "Scheduler Setup",
+          "query": "How do I build and configure schedulers?",
+          "icon": "⏰"
+        },
+        {
+          "id": "monitoring_dashboard",
+          "label": "Monitoring Dashboard",
+          "query": "How do I monitor calling schedule execution?",
+          "icon": "📊"
+        },
+        {
+          "id": "uptime_management",
+          "label": "Uptime Management",
+          "query": "What are the uptime requirements and how to ensure them?",
+          "icon": "🔝"
+        },
+        {
+          "id": "schedule_optimization",
+          "label": "Schedule Optimization",
+          "query": "How do I optimize calling windows?",
+          "icon": "📈"
+        }
+      ]
+    },
+    {
+      "id": "ds",
+      "name": "DS Team",
+      "full_name": "Data Science / QC",
+      "category": "data",
+      "description": "Accuracy and coverage monitoring",
+      "quick_actions": [
+        {
+          "id": "accuracy_monitoring",
+          "label": "Accuracy Monitoring",
+          "query": "How do I monitor process accuracy and coverage?",
+          "icon": "🎯"
+        },
+        {
+          "id": "coverage_metrics",
+          "label": "Coverage Metrics",
+          "query": "What coverage metrics should I track?",
+          "icon": "📊"
+        },
+        {
+          "id": "conflict_resolution",
+          "label": "Conflict Case Resolution",
+          "query": "How do I identify and resolve conflict cases?",
+          "icon": "⚠️"
+        },
+        {
+          "id": "linguistics_feedback",
+          "label": "Feedback to Linguistics",
+          "query": "How do I pass feedback to the Linguistics Team?",
+          "icon": "💬"
+        }
+      ]
+    },
+    {
+      "id": "linguistics",
+      "name": "Linguistics Team",
+      "full_name": "AI Training",
+      "category": "operations",
+      "description": "Bot quality improvement",
+      "quick_actions": [
+        {
+          "id": "feedback_analysis",
+          "label": "Feedback Analysis",
+          "query": "How do I analyze DS Team feedback for improvements?",
+          "icon": "🔍"
+        },
+        {
+          "id": "training_improvement",
+          "label": "Training Data Improvement",
+          "query": "How do I improve training data quality?",
+          "icon": "📚"
+        },
+        {
+          "id": "model_retraining",
+          "label": "Model Retraining",
+          "query": "When and how should I retrain models?",
+          "icon": "🔄"
+        },
+        {
+          "id": "validation_steps",
+          "label": "Validation Steps",
+          "query": "How do I validate bot improvements?",
+          "icon": "✅"
+        }
+      ]
+    },
+    {
+      "id": "ba",
+      "name": "BA Team",
+      "full_name": "Business Analysts",
+      "category": "analytics",
+      "description": "Results tracking and reporting",
+      "quick_actions": [
+        {
+          "id": "dashboard_maintenance",
+          "label": "Dashboard Maintenance",
+          "query": "How do I maintain and monitor dashboards?",
+          "icon": "📊"
+        },
+        {
+          "id": "report_generation",
+          "label": "Report Generation",
+          "query": "How do I generate and send reports?",
+          "icon": "📈"
+        },
+        {
+          "id": "data_preprocessing",
+          "label": "Data Preprocessing",
+          "query": "How do I preprocess incoming client data?",
+          "icon": "🔄"
+        },
+        {
+          "id": "kpi_tracking",
+          "label": "KPI Tracking",
+          "query": "What KPIs should I track and how?",
+          "icon": "🎯"
+        }
+      ]
+    },
+    {
+      "id": "dba",
+      "name": "DBA Team",
+      "full_name": "Database Administration",
+      "category": "data",
+      "description": "Database operations",
+      "quick_actions": [
+        {
+          "id": "database_operations",
+          "label": "Database Operations",
+          "query": "What database operations are required?",
+          "icon": "🗄️"
+        },
+        {
+          "id": "query_optimization",
+          "label": "Query Optimization",
+          "query": "How do I optimize database queries?",
+          "icon": "⚡"
+        },
+        {
+          "id": "backup_procedures",
+          "label": "Backup Procedures",
+          "query": "What are the database backup procedures?",
+          "icon": "💾"
+        },
+        {
+          "id": "data_management",
+          "label": "Data Management",
+          "query": "How do I manage and maintain data?",
+          "icon": "📊"
+        }
+      ]
+    },
+    {
+      "id": "infra",
+      "name": "INFRA Team",
+      "full_name": "Infrastructure Operations",
+      "category": "infrastructure",
+      "description": "Infrastructure operations",
+      "quick_actions": [
+        {
+          "id": "infra_management",
+          "label": "Infrastructure Management",
+          "query": "How do I manage infrastructure operations?",
+          "icon": "🏗️"
+        },
+        {
+          "id": "scaling_guidelines",
+          "label": "Scaling Guidelines",
+          "query": "What are the scaling guidelines for infrastructure?",
+          "icon": "📈"
+        },
+        {
+          "id": "reliability_standards",
+          "label": "Reliability Standards",
+          "query": "How do I ensure system reliability?",
+          "icon": "🛡️"
+        },
+        {
+          "id": "infra_monitoring",
+          "label": "Infrastructure Monitoring",
+          "query": "What infrastructure monitoring is required?",
+          "icon": "📊"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security Team",
+      "full_name": "Security & Compliance",
+      "category": "security",
+      "description": "Security and compliance",
+      "quick_actions": [
+        {
+          "id": "security_protocols",
+          "label": "Security Protocols",
+          "query": "What are the security protocols I need to follow?",
+          "icon": "🔒"
+        },
+        {
+          "id": "compliance_checklist",
+          "label": "Compliance Checklist",
+          "query": "What compliance requirements must be verified?",
+          "icon": "📋"
+        },
+        {
+          "id": "access_control",
+          "label": "Access Control",
+          "query": "How do I manage access control?",
+          "icon": "🔐"
+        },
+        {
+          "id": "incident_response",
+          "label": "Incident Response",
+          "query": "What is the security incident response process?",
+          "icon": "🚨"
+        }
+      ]
+    }
+  ]
+}

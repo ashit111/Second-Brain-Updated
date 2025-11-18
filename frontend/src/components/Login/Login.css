@@ -1,0 +1,124 @@
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #52b848 0%, #3a8f33 100%);
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.spinach-logo {
+  font-size: 64px;
+  line-height: 1;
+  margin-bottom: 16px;
+  animation: spinach-bounce 2s ease-in-out infinite;
+}
+
+@keyframes spinach-bounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.05);
+  }
+}
+
+.login-title {
+  margin-bottom: 8px !important;
+  color: #52b848;
+  font-weight: 600;
+}
+
+.login-subtitle {
+  display: block;
+  font-size: 14px;
+  color: #8c8c8c;
+}
+
+.login-form {
+  margin-top: 32px;
+}
+
+.login-form .ant-form-item-label > label {
+  font-weight: 500;
+  color: #262626;
+}
+
+.login-button {
+  height: 44px;
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #52b848;
+  border-color: #52b848;
+  margin-top: 8px;
+}
+
+.login-button:hover,
+.login-button:focus {
+  background-color: #3a8f33 !important;
+  border-color: #3a8f33 !important;
+}
+
+.login-footer {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #f0f0f0;
+  text-align: center;
+}
+
+.login-help {
+  font-size: 13px;
+  color: #8c8c8c;
+}
+
+/* Input styling */
+.login-form .ant-input-password {
+  height: 44px;
+}
+
+.login-form .ant-input-password .ant-input {
+  height: 42px;
+  font-size: 14px;
+}
+
+.login-form .ant-input-affix-wrapper {
+  border-radius: 8px;
+}
+
+.login-form .ant-input-affix-wrapper:focus,
+.login-form .ant-input-affix-wrapper-focused {
+  border-color: #52b848;
+  box-shadow: 0 0 0 2px rgba(82, 184, 72, 0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .login-container {
+    padding: 16px;
+  }
+
+  .login-card {
+    max-width: 100%;
+  }
+
+  .spinach-logo {
+    font-size: 48px;
+  }
+
+  .login-title {
+    font-size: 20px;
+  }
+}

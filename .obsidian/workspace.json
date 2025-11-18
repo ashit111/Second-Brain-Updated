@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "42a11246c4bddfde",
+    "type": "split",
+    "children": [
+      {
+        "id": "303f707324224e82",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d4b884053487ace",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Spinach-Overview.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spinach-Overview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "230dc27979d65cd0",
+    "type": "split",
+    "children": [
+      {
+        "id": "f2ec6036c506489b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a9338a766d7b130",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2ebcba6302f47cf6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ab2e94c1176811a9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9a616d53e2902b68",
+    "type": "split",
+    "children": [
+      {
+        "id": "45339bf4396a32c4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0bdd838954733229",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c32e5dd034b5bef4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3c62916caa19848b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "39d772a7126e69a4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9d4b884053487ace",
+  "lastOpenFiles": [
+    "USER_GUIDE.md",
+    "DEPLOYMENT.md",
+    "README.md",
+    "docker-compose.yml",
+    "frontend/nginx.conf",
+    "frontend/Dockerfile",
+    "QUICK-START.md",
+    "QUICK_START.md",
+    "PHASE-4-COMPLETE.md",
+    "Phase-3-Setup-Instructions.md",
+    "PHASE-3-COMPLETE.md",
+    "Phase-2-Architecture-Design.md",
+    "Phase-1-Requirements-Analysis.md",
+    "Knowledge-Bot-Execution-Plan.md",
+    "frontend/src/utils/auth.ts",
+    "frontend/src/components/Login/Login.css",
+    "frontend/src/components/Login/Login.tsx",
+    "frontend/src/components/Login",
+    "backend/app/routers/health.py.tmp.55536.1762512637076",
+    "backend/app/routers/query.py.tmp.55536.1762512625447",
+    "backend/app/middleware/auth.py",
+    "KNOWLEDGE_BASE_SUMMARY.md",
+    "knowledge_base/README.md",
+    "knowledge_base/structured_markdown/APM Team.md",
+    "frontend/src/assets/spinach-logo.png",
+    "assets/spinach-green-logo.f4c87758.png",
+    "learnings/local-embeddings-rag.md",
+    "frontend/node_modules/antd/README.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/README.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/use-iconfontcn.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/two-tone.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/tooltip.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/simple.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/root-class.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/loadModules.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/custom-icon.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/basic.md",
+    "frontend/node_modules/antd/node_modules/@ant-design/icons/docs/demo/ant-design-twotone-demo.md",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/zoom-out.svg",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/zoom-in.svg",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/zhihu.svg",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/yuque.svg",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/youtube.svg",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/yahoo.svg",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/x.svg",
+    "frontend/node_modules/@ant-design/icons-svg/inline-svg/outlined/woman.svg"
+  ]
+}
